@@ -1,0 +1,61 @@
+{
+  "schema_version": "4.0",
+  "slug": "cashflow-snapshot-pro",
+  "name": "CashFlow Snapshot Pro",
+  "platform": "stripe",
+  "niche": "Stripe App Marketplace • Cash Flow Forecasting & Reserve Optimizer",
+  "pitch_summary": "Instantly see your 12‑month cash‑flow projection and the exact cash reserve you need, saving you up to 30% on unnecessary liquidity costs.",
+  "price_display": "$29/mo",
+  "actions": [
+    "calculate_cash_flow",
+    "suggest_reserve",
+    "export_report"
+  ],
+  "sample_payload": {
+    "current_mrr": 50000,
+    "churn_rate": 0.02,
+    "avg_revenue_per_user": 100,
+    "growth_rate": 0.05,
+    "payment_cycle_days": 30,
+    "tax_rate": 0.15,
+    "currency": "USD"
+  },
+  "scopes": [],
+  "payment_url": "https://www.cronorio.com.br/venture-studio/apps/cashflow-snapshot-pro/checkout.php?plan=Pro&amount=49.0&currency=usd",
+  "value_hook": "Get your 12‑month cash‑flow forecast in 10 seconds—no login required!",
+  "aha_metric_label": "Cash Reserve Needed (USD)",
+  "free_tier_limit": "5 simulations per day",
+  "paywall_trigger": "When you request a 12‑month forecast after 5 free runs",
+  "pricing_anchor_roi": "For $29/month you save $300/month in excess liquidity costs—ROI 10× in 3 months",
+  "faq_items": [
+    {
+      "question": "How accurate is the cash flow forecast?",
+      "answer": "We use industry‑standard churn and growth assumptions, updated monthly with your actual Stripe data if you connect later."
+    },
+    {
+      "question": "Can I connect my Stripe account to auto‑update data?",
+      "answer": "Yes, you can grant read‑only access to pull real MRR, churn, and usage data—no API keys needed."
+    },
+    {
+      "question": "Is this tool suitable for non‑SaaS businesses?",
+      "answer": "While optimized for subscription models, it works for any recurring revenue business with predictable billing cycles."
+    }
+  ],
+  "seo_keywords": [
+    "cash flow forecast",
+    "subscription cash flow calculator",
+    "reserve optimization tool",
+    "cash reserve calculator",
+    "stripe cash flow analysis",
+    "subscription liquidity management"
+  ],
+  "whatsapp_share_text": "Hey, check out this instant cash‑flow forecast tool for Stripe! It shows how much cash reserve you need in 10 seconds—no login. Try it now: [link]",
+  "critic_score": 88,
+  "critic_axes": {
+    "urgent_pain_willingness_to_pay": 18,
+    "instant_aha_no_friction": 20,
+    "organic_seo_whatsapp_viral": 18,
+    "daily_weekly_retention": 12,
+    "low_marketplace_gatekeeping": 20
+  }
+}
